@@ -1,0 +1,7 @@
+real a  
+ler(a)
+
+se a mod 2 != 0.0:
+    escrever("O número", a, "é impar, então: ", a+8)
+senão:
+    escrever("O número",a, "é par, então: ", a+5)

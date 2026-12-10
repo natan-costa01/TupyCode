@@ -1,0 +1,13 @@
+logico A
+logico B
+
+A <- verdadeiro
+B <- falso
+
+se A == verdadeiro e B == verdadeiro:
+    escrever("O Booleano é VERDADEIRO")
+senão se A != B:
+    escrever("Um dos Booleano é FALSO")
+senão:
+    escrever("O Booleano é FALSO")
+    

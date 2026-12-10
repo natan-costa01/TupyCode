@@ -1,0 +1,11 @@
+real valor
+ler(valor)
+
+enquanto valor <= 0.0:
+    escrever("Insira um valor valido")
+    ler(valor)
+
+se valor > 100.0: 
+    escrever("Você recebeu 10% de desconto!! Parabéns pela compra, seu novo valor é: ", valor*0.90)
+senão: 
+    escrever("Você recebeu 5% de desconto!! Obrigado por comprar conosco, seu novo valor é: ", valor*0.95)

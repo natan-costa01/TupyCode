@@ -1,0 +1,12 @@
+inteiro numero 
+
+ler(numero)
+
+se numero > 0:
+    escrever("-"*40)
+    escrever("Resultado positivo, então o dobro: " , numero*2)
+    escrever("-"*40)
+senão:
+    escrever("-"*40)
+    escrever("Resultado negativo, então o triplo é: ", numero*3)
+    escrever("-"*40)
